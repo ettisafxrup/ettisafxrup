@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-  🦋 CSE@KUET | Founding President @Forkship | Managing @NeelaOS & @CleftuneStream | Computer Science Aficionado | Literatures and Music
+  🦋 CSE@KUET CSF@OUK | Founding President @Forkship | Managing @NeelaOS & @CleftuneStream | Computer Science Aficionado | Literatures and Music
 </h3>
 
 <br>
