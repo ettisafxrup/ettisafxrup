@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ettisaf Rup&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 218, Total Commits  : 1050, Total PRs: 13, Total Issues: 2, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 218, Total Commits  : 1053, Total PRs: 13, Total Issues: 2, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 129.21100252285262;
+        stroke-dashoffset: 129.16912129207103;
       }
     }
   
